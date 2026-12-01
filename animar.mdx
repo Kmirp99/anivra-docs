@@ -1,0 +1,129 @@
+---
+title: "Animar"
+---
+
+De poses sueltas a movimiento con peso.
+
+### Línea de tiempo de poses
+
+Cada rombo es una pose de todo el personaje. Cada tramo lleva su propio movimiento.
+
+![Línea de tiempo de poses](/m/v_tl.webp)
+
+- Cómo se lee: la barra aparece bajo la vista 3D mientras animas. Cada rombo es una pose completa del personaje; cada tramo (el espacio entre dos rombos) es el movimiento que va de una a otra, y su color dice cómo se mueve: curva, dinámica (física) o IA. La línea vertical es el fotograma actual.
+- Añadir poses: ve a otro fotograma, posa con TendonPose y pulsa Listo: aparece un rombo nuevo. Si guardas encima de una pose existente, los tramos vecinos se rehacen solos con su mismo tipo de movimiento.
+- Arrastra un rombo para cambiar el ritmo. Los tramos vecinos se estiran solos.
+- Haz clic en un tramo y elige su curva, su dinámica o IA.
+- Con el ratón encima: 1 2 3 cambian la interpolación, P reproduce el tramo y F2 renombra la pose.
+- Ctrl + clic inserta una pose. Mayús + clic elige varios tramos.SuaveLinealNaturalVivoSaltoCaídaImpulsoGolpeRebotePasoArrastreRespirarImpactoCámara lentaLátigoTambaleoFlotarMortalMortal atrásCarpaPlanchaRuedaGiro
+ⓘ Saltos y caídas usan 9,81 m/s² y pasan exactamente por tus poses intermedias.
+
+### Claves
+
+Claves de pose completas, por pasos o suaves, y una pose mezclada con lo que ya había.
+
+- Crear clave de pose guarda todos los huesos.
+- Pasos y Suave cambian toda la acción para trabajar pose a pose.
+- Aplicar pose aquí mezcla tu pose con la animación, con entrada, espera y salida.
+![Claves](/m/p_keys_transitions_es.webp)
+
+### Deslizadores de pose
+
+Pose intermedia, Acercar, Exagerar, Amplitud y Suavizar. Mueves el ratón, ves el resultado y haces clic.
+
+- En Rápido, elige la zona o deja lo seleccionado.
+- Pulsa un deslizador y mueve el ratón a izquierda o derecha.
+- Mantener pies plantados los deja donde estaban.
+ⓘ En el clip: relajado, original y exagerado, la misma pose.
+
+![Deslizadores de pose](/m/p_keys_quick_es.webp)
+
+### Fijar en el mundo
+
+Manos, pies, cabeza o cadera quietos durante un tramo mientras el cuerpo se mueve. El resultado son claves normales.
+
+- Marca las partes y elige el tramo.
+- Si quieres, elige un objeto en Pegado a: la mano lo sigue.
+- Pulsa Fijar.
+### Rotaciones sanas
+
+Encuentra vueltas de más, cambios de signo y bloqueos de ejes, y los limpia sin cambiar ninguna pose.
+
+- Revisar cuenta los problemas.
+- Sanear los quita.
+- A cuaternión y Mejor Euler convierten todas las acciones del personaje.
+### Modo ligero
+
+Apaga en el visor lo que frena la reproducción. El render no cambia y al quitarlo vuelve todo.
+
+- En Rápido, pulsa Modo ligero.
+- Anima. Púlsalo otra vez para recuperar todo.Normal912 msModo ligero11 msTiempo por fotograma en una escena con un personaje con piel y subdivisión 3. Depende de tu escena.
+### Poses a movimiento
+
+Pausas vivas, partes que llegan a destiempo, remate y pies firmes. Tus poses quedan exactas.
+
+- En Pulir, ajusta Pausas vivas, Partes a destiempo y Remate.
+- Pulsa Dar vida a las poses.
+- Los tramos con física, IA o acrobacia se respetan.
+ⓘ A la izquierda, lineal; a la derecha, la misma animación con vida.
+
+![Poses a movimiento](/m/p_keys_polish_es.webp)
+
+### Arcos en el visor
+
+La trayectoria de manos, cabeza, pecho, cadera, pies o codos, editable como una curva. El cuerpo se adapta.
+
+![Arcos en el visor](/m/v_arcs.webp)
+
+- En Pulir, Ver y editar arcos.
+- Arrastra un punto. La rueda del ratón decide cuántos fotogramas alrededor.
+- S es el pincel de suavizar y C muestra el arco en cámara.
+### Corregir y extender
+
+Cambia la pose una vez y decide hasta dónde llega el cambio.
+
+- Empezar corrección recuerda cómo está todo.
+- Corrige con TendonPose o moviendo huesos.
+- Elige: los fotogramas de alrededor, el tramo o toda la animación.
+### Revisor
+
+Busca pies que patinan, temblores, saltos, curvas rotas, rodillas del revés, choques y tiempos muertos.
+
+- Pulsa Revisar y recorre la lista.
+- Corregir solo se queda si la medida mejora.
+- Si algo es intencionado, quítalo de la lista.
+### MotionHeft
+
+Un fantasma verde muestra cómo se movería tu animación con gravedad, apoyos y equilibrio reales. Nada cambia hasta que aplicas.
+
+![MotionHeft](/m/v_fis.webp)
+
+- Abre MotionHeft. Detecta los apoyos y marca avisos.
+- Corrige lo que toca el suelo, protege poses y ajusta la fuerza.
+- Suelto añade retraso en tronco, brazos, manos, cabeza, piernas en el aire, pelo, cola y ropa con huesos. Tus poses no cambian.
+- Peso en saltos da el mismo arrastre a saltos, caídas y mortales.
+- Choques tiene en cuenta objetos de la escena. Aplicar a la animación guarda copia.
+### Mirar, clavar y pegar
+
+Cabeza y cuello siguen un objetivo, los pies dejan de patinar y las manos se pegan a un objeto o a otro hueso.
+
+- Elige el tramo y abre el menú de la línea de tiempo.
+- Mirar a objetivo, Clavar pies al suelo o Pegar manos a objetivo.
+### Vida de la cara
+
+Parpadeos, miradas y gestos pequeños donde no hay nada animado.
+
+- Si tu rig tiene controles de cara, pulsa Crear formas con los controles: salen parpadeo, cejas, sonrisa y mandíbula.
+- Elige parpadeos, mirada y gestos.
+- Pulsa Dar vida. Otra variante, otro número.
+ⓘ Funciona con shape keys habituales y con los controles de cara de Auto-Rig Pro y de Rigify. Las formas se crean en tu malla y las que ya tienes no se tocan.
+
+![Vida de la cara](/m/p_keys_face_es.webp)
+
+### Capas de ajuste
+
+Corrige encima de la animación sin tocar las claves originales.
+
+- Crear capa de ajuste.
+- Posa encima. La capa se puede silenciar o quitar.
+![Capas de ajuste](/m/p_keys_layers_es.webp)

@@ -1,0 +1,12 @@
+{
+  "$schema": "https://docs.page/docs.json",
+  "name": "Anivra",
+  "description": "Guía de Anivra, el add-on de animación para Blender de The Oakmi.",
+  "colors": { "primary": "#7C5CFF" },
+  "navigation": {
+    "groups": [
+      { "group": "Inicio", "pages": ["index"] },
+      { "group": "Guía", "pages": ["empezar", "posar", "animar", "ia-kimodo", "acabado", "copias-y-ayuda"] }
+    ]
+  }
+}

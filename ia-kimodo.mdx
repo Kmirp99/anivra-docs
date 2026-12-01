@@ -1,0 +1,66 @@
+---
+title: "IA Kimodo"
+---
+
+Tú pones las poses o dibujas el camino; la IA anima lo que falta en tu equipo. Es opcional: necesita el motor Kimodo, que no va incluido. El resto de Anivra funciona sin él.
+
+### Tutorial: de dos poses a una escena
+
+Un solo ejercicio que une TendonPose, IA Kimodo y MotionHeft. Al final tienes un personaje que camina, llega a una mesa y coge una taza.
+
+- Prepara. En IA, pulsa Indicar dónde está Kimodo y elige su carpeta. Todo corre en tu equipo.
+- Primera pose. En f1 pulsa F6, deja al personaje de pie y pulsa I para guardar la clave.
+- Pose final. En f84 llévalo junto a la mesa y arrastra la mano hasta la taza.
+- Rellena sin salir. En la misma sesión pulsa Rellenar hasta aquí: guarda la pose y anima desde la anterior. Las manos y pies fijos se quedan quietos.
+- Mira tres cosas: los pies al apoyar, la llegada de la mano y el arranque. Otra prueba una variante y Comparar vuelve a lo de antes.
+- Corrige. Si algo falla a mitad, ve a ese fotograma, arréglalo con TendonPose y rellena otra vez. Esa pose pasa a mandar.
+- Remata. MotionHeft da peso y Reducir claves deja la animación limpia para seguir editando.Si pasa estoHaz estoEl personaje flota o no pesaAplica MotionHeft a la toma.Los pies patinanMás duración, u otra toma. En un ciclo, Pies firmes.No hace lo que dice el textoEscribe una sola acción en inglés y sube a Creativa.Se aleja de tus posesBaja a Fiel o añade una pose en medio.Va a cámara lenta o corriendoMedir ritmo y ajusta los fotogramas.Atajos raros en el caminoDibuja curvas más abiertas o dale más duración.Falta memoria de vídeoLiberar VRAM y cierra otros programas con GPU.
+ⓘ Las siluetas de los clips son las poses guardadas. Todo lo que hay entre ellas lo generó Kimodo.
+
+### Dibujar camino
+
+Arrastra sobre el suelo y el personaje lo recorre. Salen tres tomas para elegir.
+
+- En IA → Recorrido pulsa Dibujar camino y arrastra desde el personaje.
+- Con Ritmo de la mano, donde dibujaste más rápido va más rápido. Apagado, velocidad constante.
+- ¿Un trozo no te convence? Dibuja encima, empezando y acabando sobre el camino: solo cambia ese trozo.
+- El reloj junto a la duración pone la Duración natural.
+- Describe la actuación en inglés, pulsa Generar 3 tomas y elige mirando llegada, giro y deslizamiento.
+Textos que puedes copiar:
+A person walks forward slowly, tired.A person sneaks, looking left and right.A person runs and stops suddenly.A person walks backwards slowly and carefully.
+ⓘ Para personajes Mixamo y Auto-Rig Pro, a cualquier velocidad de fotogramas. También puedes usar una curva de Blender.
+
+![Dibujar camino](/m/p_ai_route_es.webp)
+
+### Marcas del camino
+
+Dile dónde pararse, correr, mirar a otro lado o llegar a tiempo.
+
+- Con el camino hecho, pulsa Parar, Ritmo, Mirar o Llegar.
+- Mueve el porcentaje para colocar la marca y ajusta su valor.
+- Cuenta lo mismo en el texto: si paras, escribe stops. Así la actuación acompaña.PararSe detiene ahí los segundos que digas.RitmoDesde ahí va más rápido o más lento.MirarDesde ahí anda girado: 90 de lado, 180 de espaldas.LlegarPasa por ahí en un fotograma exacto.
+### Rellenar
+
+Genera el movimiento entre tus poses y lo ajusta para que tus poses queden exactas.
+
+- Elige Desde y Hasta, y la acción.
+- Medir ritmo te dice cuántos fotogramas pide la distancia.
+- De Fiel a Libre decides cuánto inventa la IA entre tus poses.
+- Rellenar intervalo con IA. Comparar alterna antes y después; Otra prueba otra variante.
+![Rellenar](/m/p_ai_fill_es.webp)
+
+### Texto
+
+Describe un movimiento por segmentos y genera varias tomas.
+
+- Añadir segmento por cada acción, en inglés.
+- Genera. Puedes seguir trabajando mientras tanto.
+![Texto](/m/p_ai_text_es.webp)
+
+### Aplicar toma
+
+Lleva una toma o un BVH tuyo a tu personaje como acción nueva.
+
+- Elige una toma o pulsa Importar BVH. Esto funciona sin el motor.
+- Elige posición y dirección, y Aplicar movimiento.
+![Aplicar toma](/m/p_ai_retarget_es.webp)

@@ -1,0 +1,49 @@
+---
+title: "Acabado"
+---
+
+Limpia, cierra el ciclo y entrega al motor.
+
+### Ciclos sin golpe
+
+Encuentra el tramo que mejor se repite y crea una acción nueva. La original no cambia.
+
+- Buscar el mejor tramo.
+- Elige si avanza, se queda en el sitio o lleva el avance en la raíz.
+- Pies firmes evita que patinen. Crear ciclo.
+ⓘ En nuestras pruebas, el corte entre fin e inicio bajó de 15,5 cm a 0,0 cm y el error de los pies de 14,6 cm a 0,1 cm. Depende de la animación.
+
+![Ciclos sin golpe](/m/p_finish_cycle_es.webp)
+
+### Exportar por lotes
+
+Un archivo por acción con los huesos horneados. Tu escena se queda igual.
+
+- Elige Unity, Unreal o GLB.
+- Marca acciones y carpeta.
+- Revisar avisa de lo que daría problemas en el motor. Exportar.
+![Exportar por lotes](/m/p_finish_export_es.webp)
+
+### Bakear a FK
+
+Convierte la pose visible, IK incluida, en claves FK.
+
+- Elige cada cuántos fotogramas.
+- Bakear a FK. Puede reducir claves después.
+![Bakear a FK](/m/p_finish_bake_es.webp)
+
+### Reducir claves
+
+Pocas claves por hueso dentro de una tolerancia en milímetros, con copia densa.
+
+- Ajusta la tolerancia y pulsa Reducir claves.
+- Restaurar vuelve a la versión densa.
+![Reducir claves](/m/p_finish_reduce_es.webp)
+
+### Suelo
+
+Ajusta la altura para que los pies ni atraviesen ni floten.
+
+- Elige el modo y la altura del suelo.
+- Pulsa Ajustar.
+![Suelo](/m/p_finish_floor_es.webp)
